@@ -1,0 +1,127 @@
+{
+  "batchId": "official-hongdae-20261208-pending-v1",
+  "verifiedOn": "2026-12-08",
+  "status": "pending",
+  "venues": [
+    {
+      "name": "언플러그드 라운지",
+      "address": "서울 마포구 와우산로29길 15 3층",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "플렉스 3호점",
+      "address": "서울 마포구 독막로 68",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "events": [
+    {
+      "venue": "플렉스 3호점",
+      "title": "12월 2주차 어썸나이트!",
+      "startsAt": "2026-12-08T19:30",
+      "advancePrice": null,
+      "doorPrice": 10000,
+      "lineup": "김영준, 신수정, 아킴보, 이은영, 장시우",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-08-12%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EC%96%B4%EC%8D%B8%EB%82%98%EC%9D%B4%ED%8A%B8",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-08-12%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EC%96%B4%EC%8D%B8%EB%82%98%EC%9D%B4%ED%8A%B8"
+    },
+    {
+      "venue": "언플러그드 라운지",
+      "title": "겨울안부",
+      "startsAt": "2026-12-11T19:30",
+      "advancePrice": 32000,
+      "doorPrice": 37000,
+      "lineup": "나무소년, 변하은",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-11-%EA%B2%A8%EC%9A%B8%EC%95%88%EB%B6%80",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-11-%EA%B2%A8%EC%9A%B8%EC%95%88%EB%B6%80"
+    },
+    {
+      "venue": "언플러그드 라운지",
+      "title": "추신: 안녕,",
+      "startsAt": "2026-12-12T15:00",
+      "advancePrice": 24000,
+      "doorPrice": 29000,
+      "lineup": "슬, 윤형준, 상하",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-12-%EC%B6%94%EC%8B%A0-%EC%95%88%EB%85%95-%EB%82%AE%EA%B3%B5",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-12-%EC%B6%94%EC%8B%A0-%EC%95%88%EB%85%95-%EB%82%AE%EA%B3%B5"
+    },
+    {
+      "venue": "언플러그드 라운지",
+      "title": "추신: 안녕!",
+      "startsAt": "2026-12-12T19:30",
+      "advancePrice": 26000,
+      "doorPrice": 31000,
+      "lineup": "오예린밴드, 조이풀스, 물결",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-12-%EC%B6%94%EC%8B%A0-%EC%95%88%EB%85%95",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-12-%EC%B6%94%EC%8B%A0-%EC%95%88%EB%85%95"
+    },
+    {
+      "venue": "언플러그드 라운지",
+      "title": "hello world :)",
+      "startsAt": "2026-12-13T15:00",
+      "advancePrice": 44000,
+      "doorPrice": 49000,
+      "lineup": "앤어하임 enaheim",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-13-",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-13-"
+    },
+    {
+      "venue": "언플러그드 라운지",
+      "title": "Goodbye Weekend",
+      "startsAt": "2026-12-13T19:30",
+      "advancePrice": 25000,
+      "doorPrice": 30000,
+      "lineup": "만다린 쥬스, wakeupfinn",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-13-goodbye-weekend",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-13-goodbye-weekend"
+    },
+    {
+      "venue": "언플러그드 라운지",
+      "title": "Color it! Ep. Christmas",
+      "startsAt": "2026-12-14T19:30",
+      "advancePrice": 25000,
+      "doorPrice": 30000,
+      "lineup": "체츠베리, 페이퍼라이프, 일갓",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-14-color-it-ep-christmas",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-14-color-it-ep-christmas"
+    },
+    {
+      "venue": "언플러그드 라운지",
+      "title": "아지트 15번지",
+      "startsAt": "2026-12-16T19:30",
+      "advancePrice": 24000,
+      "doorPrice": 29000,
+      "lineup": "신아영, 김석주",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-16-%EC%95%84%EC%A7%80%ED%8A%B8-15%EB%B2%88%EC%A7%80",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-16-%EC%95%84%EC%A7%80%ED%8A%B8-15%EB%B2%88%EC%A7%80"
+    },
+    {
+      "venue": "언플러그드 라운지",
+      "title": "월간 사랑: 12월호",
+      "startsAt": "2026-12-18T19:30",
+      "advancePrice": 25000,
+      "doorPrice": 30000,
+      "lineup": "박나경, 주우, 오예본",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-18-%EC%9B%94%EA%B0%84-%EC%82%AC%EB%9E%91-12%EC%9B%94%ED%98%B8",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-18-%EC%9B%94%EA%B0%84-%EC%82%AC%EB%9E%91-12%EC%9B%94%ED%98%B8"
+    }
+  ],
+  "notes": [
+    "공식 공연 상세에서 날짜·장소·가격 확인. 종일권은 별도 공연으로 세지 않음.",
+    "어썸나이트는 실제 장소인 플렉스 3호점으로 등록.",
+    "기존 12월 9일 아지트 14번지와 12월 10일 항해는 중복 등록하지 않음.",
+    "포스터 재사용 권한 미확인으로 제외. 운영자 승인 전 공개 금지.",
+    "AOR 12월 11일 공연은 공식 페이지의 시간·가격·라인업 확인이 부족하여 보류."
+  ]
+}
