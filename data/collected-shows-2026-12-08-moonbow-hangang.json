@@ -1,0 +1,170 @@
+{
+  "batchId": "official-hongdae-20261208-moonbow-hangang-pending-v1",
+  "verifiedOn": "2026-12-08",
+  "status": "pending",
+  "venues": [
+    {
+      "name": "살롱문보우",
+      "address": "서울 마포구 잔다리로 113",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "스페이스한강",
+      "address": "서울 마포구 와우산로 128 지하1층",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "아지토 라이브홀",
+      "address": "서울 서대문구 신촌역로 13 세오빌딩 지하2층",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "events": [
+    {
+      "venue": "살롱문보우",
+      "title": "먼데이프로젝트 시즌9 [n@di 단독 콘서트 ‘Dear My S@nta’]",
+      "startsAt": "2026-12-09T20:00",
+      "advancePrice": 55000,
+      "doorPrice": null,
+      "lineup": "n@di (나디)",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214295",
+      "sourceName": "멜론티켓",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214295",
+      "reviewNote": ""
+    },
+    {
+      "venue": "살롱문보우",
+      "title": "먼데이프로젝트 시즌9 [THE SMIR AWARDS - 더 스미어 연말감사제]",
+      "startsAt": "2026-12-10T20:00",
+      "advancePrice": 44000,
+      "doorPrice": null,
+      "lineup": "더 스미어",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214306",
+      "sourceName": "멜론티켓",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214306",
+      "reviewNote": ""
+    },
+    {
+      "venue": "스페이스한강",
+      "title": "먼데이프로젝트 IN 라이브클럽 : WE ARE ALIVE",
+      "startsAt": "2026-12-10T20:00",
+      "advancePrice": 33000,
+      "doorPrice": null,
+      "lineup": "플래그 (FLAG)",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214288",
+      "sourceName": "멜론티켓",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214288",
+      "reviewNote": ""
+    },
+    {
+      "venue": "아지토 라이브홀",
+      "title": "컬러풀 스테이지 #25",
+      "startsAt": "2026-12-10T20:00",
+      "advancePrice": 33000,
+      "doorPrice": null,
+      "lineup": "오륜구동, 플릿, 렘피스트",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214283",
+      "sourceName": "멜론티켓",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214283",
+      "reviewNote": ""
+    },
+    {
+      "venue": "스페이스한강",
+      "title": "차잔밴드 윈터라이브",
+      "startsAt": "2026-12-13T19:00",
+      "advancePrice": 22000,
+      "doorPrice": 22000,
+      "lineup": "차잔밴드",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd8_k0gyMckipoA3l9yY4wr93hTVUIB4KByHSKlCm4X1_d9iQ/viewform",
+      "sourceName": "공연장 공식 예매 폼",
+      "ticketUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd8_k0gyMckipoA3l9yY4wr93hTVUIB4KByHSKlCm4X1_d9iQ/viewform",
+      "reviewNote": "18:40 입장. 현장가 공개 안내 교차 확인."
+    },
+    {
+      "venue": "스페이스한강",
+      "title": "VIVARIUM : 본하 세 번째 단독 공연",
+      "startsAt": "2026-12-27T18:00",
+      "advancePrice": 33000,
+      "doorPrice": null,
+      "lineup": "본하",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeY0Gyvzp1Ro34LPZNTPFisBH6W5y5AFybFWjyVdKrskcGkPw/viewform",
+      "sourceName": "공연장 공식 예매 폼",
+      "ticketUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeY0Gyvzp1Ro34LPZNTPFisBH6W5y5AFybFWjyVdKrskcGkPw/viewform",
+      "reviewNote": "17:40 입장."
+    }
+  ],
+  "notes": [
+    "공식 예매 페이지/공연장 예매 폼 본문에서 확인. 개인정보와 입금 계좌는 수집하지 않음.",
+    "기존 오드 12/17 공연은 중복 제외. 포스터 미수집."
+  ],
+  "unverifiedLeads": [
+    {
+      "title": "Merry YEGNY!",
+      "venue": "살롱문보우",
+      "startsAt": "2026-12-23T20:00",
+      "advancePrice": 55000,
+      "evidenceUrls": [
+        "https://www.indiego.co.kr/events/2056-merry-yegny",
+        "https://eungdoit.com/performances/PF308062"
+      ],
+      "blocker": "공식 예매 링크가 메인 페이지로 연결; 상세 확인 필요"
+    },
+    {
+      "title": "404 : NOT FOUND",
+      "venue": "아지토 라이브홀",
+      "startsAt": "2026-12-11T20:00",
+      "advancePrice": 35000,
+      "doorPrice": 40000,
+      "evidenceUrls": [
+        "https://www.indiego.co.kr/events/2063-404-not-found"
+      ],
+      "blocker": "주최자 프로필 연결만 확인"
+    },
+    {
+      "title": "Oh, Caroline — Maggie's Garden 2nd EP Release Party",
+      "venue": "베이비돌",
+      "startsAt": "2026-12-12T17:00",
+      "advancePrice": 30000,
+      "doorPrice": 35000,
+      "evidenceUrls": [
+        "https://www.indiego.co.kr/events/2139-oh-caroline-maggie-s-garden-2nd-ep-relea",
+        "https://indistreet.com/gigs/2026-12-12-maggies-garden-2nd-ep-release-party-oh-caroline-1212-vw1beazsxr7lsrup3f8ugp6b"
+      ],
+      "blocker": "베이비돌/생기스튜디오 표기 상충"
+    },
+    {
+      "title": "moreru Live in Seoul 2026",
+      "venue": "베이비돌",
+      "startsAt": "2026-12-13T17:30",
+      "advancePrice": 40000,
+      "doorPrice": 50000,
+      "evidenceUrls": [
+        "https://www.indiego.co.kr/events/2141-moreru-live-in-seoul-2026"
+      ],
+      "blocker": "주최자 프로필 링크만 확인"
+    },
+    {
+      "title": "GSOD LIVE",
+      "venue": "공상온도",
+      "startsAt": "2026-12-10T20:00",
+      "advancePrice": 15000,
+      "evidenceUrls": [
+        "https://www.indiego.co.kr/events/2165-gsod-live"
+      ],
+      "blocker": "공식 스토어 접근 제한"
+    },
+    {
+      "title": "대동 단독공연 [大同團結]",
+      "venue": "스페이스한강",
+      "startsAt": "2026-12-12T19:00",
+      "advancePrice": 33000,
+      "evidenceUrls": [
+        "https://indistreet.com/gigs/2026-12-12-%EB%8C%80%EB%8F%99-%EB%8B%A8%EB%8F%85%EA%B3%B5%EC%97%B0-%E5%A4%A7%E5%90%8C%E5%9C%98%E7%B5%90-cdeyrlof2xn1aul4m82u7plq"
+      ],
+      "blocker": "예매 폼 직접 확인 필요"
+    }
+  ]
+}
