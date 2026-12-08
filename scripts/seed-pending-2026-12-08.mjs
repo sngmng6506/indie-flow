@@ -1,7 +1,7 @@
 // Import this manually checked batch into the existing admin review queue once.
 import postgres from 'postgres';
 import { readFile } from 'node:fs/promises';
-const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json'];
+const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json'];
 for(const file of files) await importBatch(file);
 async function importBatch(file){
 const seed=JSON.parse(await readFile(new URL(file,import.meta.url),'utf8'));
@@ -22,11 +22,12 @@ for(const e of seed.events){
   const allowed = {
     '플렉스 3호점':['www.unplugged-lounge.com'],
     '언플러그드 라운지':['www.unplugged-lounge.com'],
-    'KT&G상상마당 홍대':['www.sangsangmadang.com','highjinkx.squarespace.com'],
+    'KT&G상상마당 홍대':['www.sangsangmadang.com','highjinkx.squarespace.com','ticket.melon.com'],
     '벨르':['velr.co.kr'],
     '롤링홀':['rollinghall.co.kr','www.rollinghall.co.kr','w.rollinghall.co.kr','gimbabrecords2.com'],
     '무신사 개러지':['highjinkx.squarespace.com','gimbabrecords2.com','homecomings.jp','luck-life.com'],
-    '얼라이브홀':['facility.ticketlink.co.kr'],
+    '얼라이브홀':['facility.ticketlink.co.kr','ticket.melon.com'],
+    '프리즘홀':['ticket.melon.com'],
     '우무지':['www.wumuji.com'],
     '우주정거장':['www.space-culture.co.kr'],
     '프리버드':['www.ticketlink.co.kr'],
