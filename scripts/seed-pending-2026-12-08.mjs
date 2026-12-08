@@ -1,7 +1,7 @@
 // Import this manually checked batch into the existing admin review queue once.
 import postgres from 'postgres';
 import { readFile } from 'node:fs/promises';
-const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json','../data/collected-shows-2026-12-08-moonbow-hangang.json','../data/collected-shows-2026-12-08-unplugged.json','../data/collected-shows-2026-12-08-relay.json','../data/collected-shows-2026-12-08-aor-entenbach.json'];
+const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json','../data/collected-shows-2026-12-08-moonbow-hangang.json','../data/collected-shows-2026-12-08-unplugged.json','../data/collected-shows-2026-12-08-relay.json','../data/collected-shows-2026-12-08-aor-entenbach.json','../data/collected-shows-2026-12-08-jazz-theaters.json'];
 for(const file of files) await importBatch(file);
 async function importBatch(file){
 const seed=JSON.parse(await readFile(new URL(file,import.meta.url),'utf8'));
@@ -33,6 +33,9 @@ for(const e of seed.events){
     '프리즘홀':['ticket.melon.com'],
     'AOR':['allofrock.co.kr'],
     '엔텐바흐':['ticket.melon.com'],
+    '클럽 에반스':['www.clubevans.com'],
+    '구름아래소극장':['ticket.melon.com','nol.yanolja.com'],
+    '웨스트브릿지 라이브홀':['nol.yanolja.com','web-gateway.kint5.inpk.io'],
     '살롱문보우':['ticket.melon.com'],
     '스페이스한강':['ticket.melon.com','docs.google.com'],
     '아지토 라이브홀':['ticket.melon.com'],
