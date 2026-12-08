@@ -1,0 +1,368 @@
+{
+  "batchId": "official-hongdae-20261208-jazz-theaters-pending-v1",
+  "verifiedOn": "2026-12-08",
+  "status": "pending",
+  "venues": [
+    {
+      "name": "클럽 에반스",
+      "address": "서울 마포구 와우산로 63 2층",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "구름아래소극장",
+      "address": "서울 마포구 와우산로29가길 15",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "웨스트브릿지 라이브홀",
+      "address": "서울 마포구 와우산로25길 6 지하3층",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "events": [
+    {
+      "venue": "클럽 에반스",
+      "title": "박지은 Quartet",
+      "startsAt": "2026-12-09T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "박지은, 임채선, 송인섭, 김성화",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=9&month=12&wr_id=1578&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "최민석 Faceless Pictures",
+      "startsAt": "2026-12-10T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "최민석, 김상범, 안성민, 박상현",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=10&month=12&wr_id=1561&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "김민준 Quintet",
+      "startsAt": "2026-12-11T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "김민준, 김태국, 박준서, 전한국, 송하연",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=11&month=12&wr_id=1562&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "살롱 드 오수경",
+      "startsAt": "2026-12-12T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "오수경, 박은서, 서수민, 이신우",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=12&month=12&wr_id=1583&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "Do Trio",
+      "startsAt": "2026-12-13T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "남메아리, Bruce Kang, 서수진",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=13&month=12&wr_id=1577&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "Super Jam Day",
+      "startsAt": "2026-12-14T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=14&month=12&wr_id=1568&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "공식 일정 20:00 시작, 잼 세션 참여 연주진 및 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "Urban Jam Day",
+      "startsAt": "2026-12-15T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=15&month=12&wr_id=1569&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "공식 일정 20:00 시작, 잼 세션 참여 연주진 및 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "오진원 Trio +1",
+      "startsAt": "2026-12-16T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "오진원, 강환수, 김종현, 김기범",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=16&month=12&wr_id=1584&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "Paul Kirby Quintet",
+      "startsAt": "2026-12-17T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "Phil Grenadier, 임달균, Paul Kirby, Sean Pentland, JK Kim",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=17&month=12&wr_id=1563&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "재즈피플 라이징스타 밴드",
+      "startsAt": "2026-12-18T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "예진 안젤라 박, 민홍기, 김태국, 조유윤, 김민준, 김종현, 송하연",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=18&month=12&wr_id=1581&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "임경은 프로젝트",
+      "startsAt": "2026-12-19T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "임경은, 송영주, 김호철, 김종현, 윤혜진",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=19&month=12&wr_id=1580&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "김은미 Quintet",
+      "startsAt": "2026-12-20T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "김은미, 서효상, 박종현, 김인영, 이소월",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=20&month=12&wr_id=1575&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "Super Jam Day",
+      "startsAt": "2026-12-21T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=21&month=12&wr_id=1570&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "공식 일정 20:00 시작, 잼 세션 참여 연주진 및 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "Urban Jam Day",
+      "startsAt": "2026-12-22T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=22&month=12&wr_id=1571&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "공식 일정 20:00 시작, 잼 세션 참여 연주진 및 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "신소이 재즈밴드",
+      "startsAt": "2026-12-23T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "신소이, 김지석, 박종현, 한현우, 오종대",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=23&month=12&wr_id=1564&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "NIBUY",
+      "startsAt": "2026-12-25T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "NIBUY, 김민준, 전용하, 성유빈, 최영서, 이두현",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=25&month=12&wr_id=1579&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "Super Jam Day",
+      "startsAt": "2026-12-28T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=28&month=12&wr_id=1572&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "공식 일정 20:00 시작, 잼 세션 참여 연주진 및 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "Urban Jam Day",
+      "startsAt": "2026-12-29T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=29&month=12&wr_id=1573&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "공식 일정 20:00 시작, 잼 세션 참여 연주진 및 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "Funk Do Bounce",
+      "startsAt": "2026-12-30T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "김소진, 신현호, 서한울, 박서하",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=30&month=12&wr_id=1574&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "클럽 에반스",
+      "title": "ZEROWHO UNIVERSE",
+      "startsAt": "2026-12-31T20:00",
+      "advancePrice": null,
+      "doorPrice": null,
+      "lineup": "김민준, 전용하, 성유빈, 이민기, 김수빈, ZEROWHO",
+      "sourceUrl": "https://www.clubevans.com/bbs/board.php?bo_table=schedule&day=31&month=12&wr_id=1582&year=2026",
+      "sourceName": "클럽 에반스 공식 공연 일정",
+      "ticketUrl": null,
+      "reviewNote": "19:00 입장, 20:00~20:50 1부, 21:20~22:10 2부. 입장료 미확인."
+    },
+    {
+      "venue": "구름아래소극장",
+      "title": "ALEPH Listening Session: [대상 a]",
+      "startsAt": "2026-12-20T18:00",
+      "advancePrice": 44000,
+      "doorPrice": null,
+      "lineup": "알레프 (ALEPH)",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214457",
+      "sourceName": "멜론티켓",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214457",
+      "reviewNote": ""
+    },
+    {
+      "venue": "구름아래소극장",
+      "title": "산만한시선 단독콘서트 ‘Our House’",
+      "startsAt": "2026-12-26T17:00",
+      "advancePrice": 55000,
+      "doorPrice": null,
+      "lineup": "산만한시선",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214365",
+      "sourceName": "멜론티켓",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214365",
+      "reviewNote": ""
+    },
+    {
+      "venue": "구름아래소극장",
+      "title": "O.O.O 단독 콘서트 : 영원(永遠)",
+      "startsAt": "2026-12-27T17:00",
+      "advancePrice": 66000,
+      "doorPrice": null,
+      "lineup": "O.O.O",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214408",
+      "sourceName": "멜론티켓",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214408",
+      "reviewNote": ""
+    },
+    {
+      "venue": "구름아래소극장",
+      "title": "Project ‘RAW’ : PYUNSUNGHYUN Live Session",
+      "startsAt": "2026-12-31T19:00",
+      "advancePrice": 99000,
+      "doorPrice": null,
+      "lineup": "편성현 (PYUNSUNGHYUN)",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26015821",
+      "sourceName": "NOL 티켓",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26015821",
+      "reviewNote": ""
+    },
+    {
+      "venue": "웨스트브릿지 라이브홀",
+      "title": "NEMESIS Nightfall to Snowfall Tour 2026 - 서울",
+      "startsAt": "2026-12-19T18:00",
+      "advancePrice": 77000,
+      "doorPrice": null,
+      "lineup": "네미시스",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26016398",
+      "sourceName": "NOL 티켓",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26016398",
+      "reviewNote": "예매대기 표시. 판매 상태 재확인."
+    },
+    {
+      "venue": "웨스트브릿지 라이브홀",
+      "title": "2026 미드나잇먼치스 레이블 콘서트 〈Family Meal Vol. 3〉",
+      "startsAt": "2026-12-20T17:00",
+      "advancePrice": 44000,
+      "doorPrice": null,
+      "lineup": "",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26017214",
+      "sourceName": "NOL 티켓",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017214",
+      "reviewNote": "공식 예매처에 라인업 본문 미노출, 예매대기 표시."
+    },
+    {
+      "venue": "웨스트브릿지 라이브홀",
+      "title": "Madmans Esprit ONEMAN LIVE IN SEOUL「severance」",
+      "startsAt": "2027-01-02T18:00",
+      "advancePrice": 50000,
+      "doorPrice": 55000,
+      "lineup": "Madmans Esprit, DEAD BOY",
+      "sourceUrl": "https://web-gateway.kint5.inpk.io/en/ticket/products/26016415",
+      "sourceName": "NOL World",
+      "ticketUrl": "https://web-gateway.kint5.inpk.io/en/ticket/products/26016415",
+      "reviewNote": "일반권 기준. 17:30 입장."
+    }
+  ],
+  "notes": [
+    "공식 개별 공연 페이지에서 날짜·시각을 확인. 클럽 에반스 1부·2부를 한 공연으로 묶음. 12/8 이미 지난 시작 시간은 제외.",
+    "공식 예매가만 사용. 에반스 가격은 미확인으로 null. 인디 서비스 범위상 뮤지컬·팬미팅 제외. 포스터 미수집."
+  ],
+  "unverifiedLeads": [
+    {
+      "venue": "웨스트브릿지 라이브홀",
+      "title": "GALAXY EXPRESS NOW HERE 20TH ANNIVERSARY 5TH ALBUM RELEASE SHOW",
+      "startsAt": "2026-12-23T20:00",
+      "advancePrice": 55000,
+      "sourceUrl": "https://www.indiego.co.kr/events/2164-galaxy-express-now-here-20th-anniversary",
+      "blocker": "공식 예매 폼 원본 미확인"
+    }
+  ],
+  "coverageNotes": [
+    "ASTRA Live 및 기타 재즈바는 확정 신규 공연 원본 미확인."
+  ]
+}
