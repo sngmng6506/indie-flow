@@ -1,7 +1,7 @@
 // Import this manually checked batch into the existing admin review queue once.
 import postgres from 'postgres';
 import { readFile } from 'node:fs/promises';
-const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json','../data/collected-shows-2026-12-08-moonbow-hangang.json','../data/collected-shows-2026-12-08-unplugged.json','../data/collected-shows-2026-12-08-relay.json','../data/collected-shows-2026-12-08-aor-entenbach.json','../data/collected-shows-2026-12-08-jazz-theaters.json','../data/collected-shows-2026-12-09-winter-encore.json'];
+const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json','../data/collected-shows-2026-12-08-moonbow-hangang.json','../data/collected-shows-2026-12-08-unplugged.json','../data/collected-shows-2026-12-08-relay.json','../data/collected-shows-2026-12-08-aor-entenbach.json','../data/collected-shows-2026-12-08-jazz-theaters.json','../data/collected-shows-2026-12-09-winter-encore.json','../data/collected-shows-2026-12-09-ticket-recheck.json'];
 for(const file of files) await importBatch(file);
 async function importBatch(file){
 const seed=JSON.parse(await readFile(new URL(file,import.meta.url),'utf8'));
@@ -49,7 +49,8 @@ for(const e of seed.events){
     '무대륙':['docs.google.com'],
     '인피니티클럽':['docs.google.com'],
     '록집':['docs.google.com'],
-    '서보아트스페이스 보이드홀':['gogohawk.moss.sc'],
+    '서보아트스페이스 보이드홀':['gogohawk.moss.sc','nol.yanolja.com'],
+    '엠피엠지 LOUNGE M.':['nol.yanolja.com'],
     '거거덩 라운지':['daesocalling.moss.sc'],
     '생기스튜디오':['dreamtobe.moss.sc']
   };
