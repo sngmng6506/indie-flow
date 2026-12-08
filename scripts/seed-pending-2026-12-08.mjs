@@ -1,7 +1,7 @@
 // Import this manually checked batch into the existing admin review queue once.
 import postgres from 'postgres';
 import { readFile } from 'node:fs/promises';
-const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json'];
+const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json'];
 for(const file of files) await importBatch(file);
 async function importBatch(file){
 const seed=JSON.parse(await readFile(new URL(file,import.meta.url),'utf8'));
@@ -22,9 +22,11 @@ for(const e of seed.events){
   const allowed = {
     '플렉스 3호점':['www.unplugged-lounge.com'],
     '언플러그드 라운지':['www.unplugged-lounge.com'],
-    'KT&G상상마당 홍대':['www.sangsangmadang.com'],
+    'KT&G상상마당 홍대':['www.sangsangmadang.com','highjinkx.squarespace.com'],
     '벨르':['velr.co.kr'],
-    '롤링홀':['rollinghall.co.kr','www.rollinghall.co.kr','w.rollinghall.co.kr'],
+    '롤링홀':['rollinghall.co.kr','www.rollinghall.co.kr','w.rollinghall.co.kr','gimbabrecords2.com'],
+    '무신사 개러지':['highjinkx.squarespace.com','gimbabrecords2.com','homecomings.jp','luck-life.com'],
+    '얼라이브홀':['facility.ticketlink.co.kr'],
     '우무지':['www.wumuji.com'],
     '공상온도':['gongsangondo.moss.sc','joymin.moss.sc'],
     '채널1969':['thisisaboutwiki.moss.sc'],
@@ -36,7 +38,7 @@ for(const e of seed.events){
   if(source.protocol!=='https:' || source.username || source.password || !allowed[e.venue]?.includes(source.hostname)) throw new Error('Unexpected source');
   if(e.ticketUrl){
     const ticket=new URL(e.ticketUrl);
-    if(ticket.protocol!=='https:' || ticket.username || ticket.password || ![source.hostname,'ticket.melon.com'].includes(ticket.hostname)) throw new Error('Unexpected ticket URL');
+    if(ticket.protocol!=='https:' || ticket.username || ticket.password || ![source.hostname,'ticket.melon.com','ticket.29cm.co.kr','ticket.yes24.com','www.ticketlink.co.kr'].includes(ticket.hostname)) throw new Error('Unexpected ticket URL');
   }
   for(const p of [e.advancePrice,e.doorPrice]) if(p!==null&&(!Number.isSafeInteger(p)||p<0)) throw new Error('Invalid price');
 }
