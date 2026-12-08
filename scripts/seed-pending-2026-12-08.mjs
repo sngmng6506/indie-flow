@@ -1,7 +1,7 @@
 // Import this manually checked batch into the existing admin review queue once.
 import postgres from 'postgres';
 import { readFile } from 'node:fs/promises';
-const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json'];
+const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json'];
 for(const file of files) await importBatch(file);
 async function importBatch(file){
 const seed=JSON.parse(await readFile(new URL(file,import.meta.url),'utf8'));
@@ -28,6 +28,8 @@ for(const e of seed.events){
     '무신사 개러지':['highjinkx.squarespace.com','gimbabrecords2.com','homecomings.jp','luck-life.com'],
     '얼라이브홀':['facility.ticketlink.co.kr'],
     '우무지':['www.wumuji.com'],
+    '우주정거장':['www.space-culture.co.kr'],
+    '프리버드':['www.ticketlink.co.kr'],
     '공상온도':['gongsangondo.moss.sc','joymin.moss.sc'],
     '채널1969':['thisisaboutwiki.moss.sc'],
     '서보아트스페이스 보이드홀':['gogohawk.moss.sc'],
