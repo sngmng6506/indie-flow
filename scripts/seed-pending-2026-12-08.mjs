@@ -1,7 +1,7 @@
 // Import this manually checked batch into the existing admin review queue once.
 import postgres from 'postgres';
 import { readFile } from 'node:fs/promises';
-const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json'];
+const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json','../data/collected-shows-2026-12-08-moonbow-hangang.json'];
 for(const file of files) await importBatch(file);
 async function importBatch(file){
 const seed=JSON.parse(await readFile(new URL(file,import.meta.url),'utf8'));
@@ -28,6 +28,9 @@ for(const e of seed.events){
     '무신사 개러지':['highjinkx.squarespace.com','gimbabrecords2.com','homecomings.jp','luck-life.com'],
     '얼라이브홀':['facility.ticketlink.co.kr','ticket.melon.com'],
     '프리즘홀':['ticket.melon.com'],
+    '살롱문보우':['ticket.melon.com'],
+    '스페이스한강':['ticket.melon.com','docs.google.com'],
+    '아지토 라이브홀':['ticket.melon.com'],
     '우무지':['www.wumuji.com'],
     '우주정거장':['www.space-culture.co.kr'],
     '프리버드':['www.ticketlink.co.kr'],
@@ -39,6 +42,7 @@ for(const e of seed.events){
   };
   const source=new URL(e.sourceUrl);
   if(source.protocol!=='https:' || source.username || source.password || !allowed[e.venue]?.includes(source.hostname)) throw new Error('Unexpected source');
+  if(source.hostname==='docs.google.com' && !/^\/forms\/d\/e\/[A-Za-z0-9_-]+\/viewform$/.test(source.pathname)) throw new Error('Unexpected form path');
   if(e.ticketUrl){
     const ticket=new URL(e.ticketUrl);
     if(ticket.protocol!=='https:' || ticket.username || ticket.password || ![source.hostname,'ticket.melon.com','ticket.29cm.co.kr','ticket.yes24.com','www.ticketlink.co.kr'].includes(ticket.hostname)) throw new Error('Unexpected ticket URL');
