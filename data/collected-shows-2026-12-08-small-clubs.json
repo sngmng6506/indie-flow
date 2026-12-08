@@ -1,0 +1,116 @@
+{
+  "batchId": "official-hongdae-20261208-small-clubs-pending-v1",
+  "verifiedOn": "2026-12-08",
+  "status": "pending",
+  "venues": [
+    {
+      "name": "우주정거장",
+      "address": "서울 마포구 와우산로29길 16 지하1층",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "프리버드",
+      "address": "서울 마포구 와우산로17길 19-22 DO빌딩 지하1층",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "우무지",
+      "address": "서울 마포구 독막로8길 7 지하1층",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "events": [
+    {
+      "venue": "우주정거장",
+      "title": "로켓라이브 106F",
+      "startsAt": "2026-12-09T19:30",
+      "advancePrice": 20000,
+      "doorPrice": null,
+      "lineup": "어린이보호구역, Veil, hblossom",
+      "sourceUrl": "https://www.space-culture.co.kr/144/?idx=2445",
+      "ticketUrl": "https://www.space-culture.co.kr/144/?idx=2445",
+      "sourceName": "스페이스컬처 공식 예매",
+      "reviewNote": "공식 페이지 정상가 25,000원 표기; 현장가인지 불명확해 미입력."
+    },
+    {
+      "venue": "우주정거장",
+      "title": "집집라이브 102F",
+      "startsAt": "2026-12-10T19:30",
+      "advancePrice": 20000,
+      "doorPrice": 25000,
+      "lineup": "이하소, 안효주, 이가원",
+      "sourceUrl": "https://www.space-culture.co.kr/LIVEMUSIC/?idx=2446",
+      "ticketUrl": "https://www.space-culture.co.kr/LIVEMUSIC/?idx=2446",
+      "sourceName": "스페이스컬처 공식 예매",
+      "reviewNote": "19:00 입장. 현장가는 공개 공연 안내와 교차 확인."
+    },
+    {
+      "venue": "우주정거장",
+      "title": "우주라이브 [EPILEPSY]",
+      "startsAt": "2026-12-13T19:00",
+      "advancePrice": 20000,
+      "doorPrice": 25000,
+      "lineup": "EPILEPSY",
+      "sourceUrl": "https://www.space-culture.co.kr/62/?idx=2447",
+      "ticketUrl": "https://www.space-culture.co.kr/62/?idx=2447",
+      "sourceName": "스페이스컬처 공식 예매",
+      "reviewNote": "18:30 입장. 현장가는 공개 공연 안내와 교차 확인."
+    },
+    {
+      "venue": "우주정거장",
+      "title": "집집라이브 103F",
+      "startsAt": "2026-12-17T19:30",
+      "advancePrice": 20000,
+      "doorPrice": 25000,
+      "lineup": "꽁달섬, 이문득, 오현호밴드",
+      "sourceUrl": "https://www.space-culture.co.kr/LIVEMUSIC/?idx=2449",
+      "ticketUrl": "https://www.space-culture.co.kr/LIVEMUSIC/?idx=2449",
+      "sourceName": "스페이스컬처 공식 예매",
+      "reviewNote": "19:00 입장. 현장가는 공개 공연 안내와 교차 확인."
+    },
+    {
+      "venue": "프리버드",
+      "title": "2026 EARLY MERRY NIGHT",
+      "startsAt": "2026-12-18T19:00",
+      "advancePrice": 40000,
+      "doorPrice": null,
+      "lineup": "스타트라인, 조이풀스, 메리헤이데이",
+      "sourceUrl": "https://www.ticketlink.co.kr/help/notice/66616",
+      "ticketUrl": "https://www.ticketlink.co.kr/product/67374",
+      "sourceName": "티켓링크 공식 공지",
+      "reviewNote": "12세 이상 관람 가능."
+    },
+    {
+      "venue": "우주정거장",
+      "title": "Young & Free 크리스마스 파티 [외로워서 그래? 나도]",
+      "startsAt": "2026-12-24T20:00",
+      "advancePrice": 45000,
+      "doorPrice": null,
+      "lineup": "BROWN TIGGER BAND, MANGROVE",
+      "sourceUrl": "https://www.space-culture.co.kr/62/?idx=2448",
+      "ticketUrl": "https://www.space-culture.co.kr/62/?idx=2448",
+      "sourceName": "스페이스컬처 공식 예매",
+      "reviewNote": "정상가 50,000원; 현장가 미확인. 수험생·미성년자 할인 조건은 원문 참조."
+    },
+    {
+      "venue": "우무지",
+      "title": "세대공감 · 연말 대통합 스페셜",
+      "startsAt": "2026-12-26T15:00",
+      "advancePrice": 50000,
+      "doorPrice": 55000,
+      "lineup": "레드씨, 오다준, 데킬라올드패션드, 피어, 알케드, 소소욘, 서울부인, 나타샤, 크랙샷, 해리빅버튼, 더베인, 아나키컬쳐, 위지수",
+      "sourceUrl": "https://www.wumuji.com/schedule",
+      "ticketUrl": null,
+      "sourceName": "우무지 공식 일정",
+      "reviewNote": "공식 일정에 날짜 확인; 시간·가격·라인업은 공개 공연 안내와 교차 확인. 공식 일정의 오픈 상태와 외부 예매 공지가 상충해 승인 전 판매 상태 재확인."
+    }
+  ],
+  "notes": [
+    "공식 공연장·예매처 확인. 할인 전 정상가를 현장가로 추정하지 않음.",
+    "클럽FF·클럽 빵·스트레인지프룻·인피니티클럽은 원본/시간 미확인 항목 보류. 다중 공연장 페스티벌은 장소별 시작 시간 검수 후 등록.",
+    "포스터 미수집; 기존 운영자 승인 정책 유지."
+  ]
+}
