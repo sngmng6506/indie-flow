@@ -1,0 +1,137 @@
+{
+  "batchId": "official-hongdae-20261208-aor-entenbach-pending-v1",
+  "verifiedOn": "2026-12-08",
+  "status": "pending",
+  "venues": [
+    {
+      "name": "AOR",
+      "address": "서울 마포구 와우산로 156 지하1층",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "엔텐바흐",
+      "address": "서울 마포구 동교로 178 지하1층",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "events": [
+    {
+      "venue": "AOR",
+      "title": "A.O.R CRAZY FRIDAY",
+      "startsAt": "2026-12-11T19:30",
+      "advancePrice": 30000,
+      "doorPrice": 35000,
+      "lineup": "세로, 우무해, 루미너스데이, 체츠베리, THE VV",
+      "sourceUrl": "https://allofrock.co.kr/board/product/read.html?board_no=8&no=3843",
+      "sourceName": "AOR 공식 공연안내",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://indistreet.com/venues/clubaor",
+        "https://www.indiego.co.kr/concerts/hongdae"
+      ],
+      "reviewNote": "공식 게시판에서 날짜와 제목 확인. 시간·가격·출연진은 비교 자료 기준으로 승인 전 원본 포스터 재확인 필요."
+    },
+    {
+      "venue": "엔텐바흐",
+      "title": "이지함 단독 콘서트 〈YEAR-END PARTY 2026〉",
+      "startsAt": "2026-12-13T17:30",
+      "advancePrice": 66000,
+      "doorPrice": null,
+      "lineup": "이지함",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214289",
+      "sourceName": "멜론티켓 공식 예매",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214289",
+      "reviewNote": "공식 예매처 상세에서 장소·일시·가격 확인."
+    }
+  ],
+  "unverifiedLeads": [
+    {
+      "venue": "코스모스루비",
+      "title": "Saturday Night Live",
+      "startsAt": "2026-12-12T19:00",
+      "advancePrice": 30000,
+      "doorPrice": 35000,
+      "sourceUrl": "https://www.indiego.co.kr/events/2060-%EC%BD%94%EC%8A%A4%EB%AA%A8%EC%8A%A4x%EB%A3%A8%EB%B9%84-saturday-night-live",
+      "blocker": "공식 원본 게시물 확인 필요; 비교 자료로만 기록"
+    },
+    {
+      "venue": "코스모스루비",
+      "title": "Saturday Night Live",
+      "startsAt": "2026-12-19T19:00",
+      "advancePrice": 30000,
+      "doorPrice": 35000,
+      "sourceUrl": "https://www.indiego.co.kr/events/2061-%EC%BD%94%EC%8A%A4%EB%AA%A8%EC%8A%A4x%EB%A3%A8%EB%B9%84-saturday-night-live",
+      "blocker": "공식 원본 게시물 확인 필요; 비교 자료로만 기록"
+    },
+    {
+      "venue": "코스모스루비",
+      "title": "co'S MORE FESTA DAY 1",
+      "startsAt": "2026-12-24T20:00",
+      "advancePrice": 30000,
+      "doorPrice": null,
+      "sourceUrl": "https://www.indiego.co.kr/events/2062-co-s-more-festa-day-1",
+      "blocker": "공식 원본 게시물 확인 필요; 비교 자료로만 기록"
+    },
+    {
+      "venue": "코스모스루비",
+      "title": "co'S MORE FESTA DAY 2",
+      "startsAt": "2026-12-25T20:00",
+      "advancePrice": 30000,
+      "doorPrice": null,
+      "sourceUrl": "https://www.indiego.co.kr/events/2162-co-s-more-festa-day-2",
+      "blocker": "공식 원본 게시물 확인 필요; 비교 자료로만 기록"
+    },
+    {
+      "venue": "코스모스루비",
+      "title": "co'S MORE FESTA DAY 3",
+      "startsAt": "2026-12-26T20:00",
+      "advancePrice": 30000,
+      "doorPrice": null,
+      "sourceUrl": "https://www.indiego.co.kr/events/2163-co-s-more-festa-day-3",
+      "blocker": "공식 원본 게시물 확인 필요; 비교 자료로만 기록"
+    },
+    {
+      "venue": "VICTIM",
+      "title": "ALL OF THE DAYS WE HAD",
+      "startsAt": "2026-12-12T18:00",
+      "advancePrice": null,
+      "doorPrice": 30000,
+      "sourceUrl": "https://www.indiego.co.kr/events/2172-all-of-the-days-we-had",
+      "blocker": "공식 원본 게시물 확인 필요; 비교 자료로만 기록"
+    },
+    {
+      "venue": "VICTIM",
+      "title": "ROCKERS ON FRIDAY vol.114",
+      "startsAt": "2026-12-18T19:30",
+      "advancePrice": null,
+      "doorPrice": null,
+      "sourceUrl": "https://bandspace.co.kr/venues/club-victim",
+      "blocker": "공식 원본 게시물 확인 필요; 비교 자료로만 기록"
+    },
+    {
+      "venue": "VICTIM",
+      "title": "NIGHT OF VICTIM vol.115",
+      "startsAt": "2026-12-20T18:30",
+      "advancePrice": null,
+      "doorPrice": null,
+      "sourceUrl": "https://bandspace.co.kr/shows/night-of-victim-vol-115",
+      "blocker": "공식 원본 게시물 확인 필요; 비교 자료로만 기록"
+    },
+    {
+      "venue": "VICTIM",
+      "title": "NIGHT OF VICTIM vol.116",
+      "startsAt": "2026-12-27T18:30",
+      "advancePrice": null,
+      "doorPrice": null,
+      "sourceUrl": "https://bandspace.co.kr/shows/night-of-victim-vol-116",
+      "blocker": "공식 원본 게시물 확인 필요; 비교 자료로만 기록"
+    }
+  ],
+  "notes": [
+    "공식 게시판 또는 공식 예매처의 공연 존재 확인 건만 pending 등록. 비교 사이트는 누락 검토에만 사용.",
+    "코스모스루비 12/31 차세대 및 2027년 1월 일정은 시작시간·원본 추가 확인 필요. 001 라이브홀은 확정 신규 일정 확인하지 못함. 기존 VICTIM 12/11·12/13 등록분 중복 제외.",
+    "포스터, 개인정보 및 계좌정보 미수집."
+  ]
+}
