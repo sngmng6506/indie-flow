@@ -1,0 +1,85 @@
+{
+  "batchId": "official-hongdae-20261209-winter-encore-pending-v1",
+  "verifiedOn": "2026-12-09",
+  "status": "pending",
+  "venues": [
+    {
+      "name": "언플러그드 라운지",
+      "address": "서울 마포구 와우산로29길 15 3층",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "구름아래소극장",
+      "address": "서울 마포구 와우산로29가길 15",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "events": [
+    {
+      "venue": "언플러그드 라운지",
+      "title": "Merry Christmas at Unplugged, Vol. 1 (낮 공연)",
+      "startsAt": "2026-12-19T15:00",
+      "advancePrice": 30000,
+      "doorPrice": 35000,
+      "lineup": "모든, 삼월생, 닙아카이브",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-19-merry-christmas-at-unplugged-vol-1-1500",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-19-merry-christmas-at-unplugged-vol-1-1500",
+      "reviewNote": "회차별 일반권 가격; CD 패키지 별도."
+    },
+    {
+      "venue": "언플러그드 라운지",
+      "title": "Merry Christmas at Unplugged, Vol. 1 (밤 공연)",
+      "startsAt": "2026-12-19T19:30",
+      "advancePrice": 30000,
+      "doorPrice": 35000,
+      "lineup": "나르디스, 더 스미어, 이파란",
+      "sourceUrl": "https://www.unplugged-lounge.com/performances/2026-12-19-merry-christmas-at-unplugged-vol-1-1500",
+      "sourceName": "언플러그드 라운지 공식 예매",
+      "ticketUrl": "https://www.unplugged-lounge.com/performances/2026-12-19-merry-christmas-at-unplugged-vol-1-1500",
+      "reviewNote": "공식 낮 공연 상세 공지 내 밤 회차 확인; 동일 예매 폼 사용."
+    },
+    {
+      "venue": "구름아래소극장",
+      "title": "산울림 김창훈 & 까망 시노래 콘서트: 당신, 아프지마",
+      "startsAt": "2026-12-22T19:30",
+      "advancePrice": 99000,
+      "doorPrice": null,
+      "lineup": "김창훈, 까망",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26016473",
+      "sourceName": "NOL 공식 예매",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26016473",
+      "reviewNote": "일부 보도는 19:00 표기; 공식 예매처 운영시간 19:30 기준으로 검수."
+    },
+    {
+      "venue": "구름아래소극장",
+      "title": "2027 짙은 겨울 콘서트 〈겨울이 짙어질 때〉- 서울",
+      "startsAt": "2027-01-30T17:00",
+      "advancePrice": 77000,
+      "doorPrice": null,
+      "lineup": "짙은",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26017054",
+      "sourceName": "NOL 공식 예매",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017054",
+      "reviewNote": "공식 예매처 회차별 운영시간 확인. 예매대기 표시."
+    },
+    {
+      "venue": "구름아래소극장",
+      "title": "2027 짙은 겨울 콘서트 〈겨울이 짙어질 때〉- 서울",
+      "startsAt": "2027-01-31T16:00",
+      "advancePrice": 77000,
+      "doorPrice": null,
+      "lineup": "짙은",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26017054",
+      "sourceName": "NOL 공식 예매",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26017054",
+      "reviewNote": "공식 예매처 회차별 운영시간 확인. 예매대기 표시."
+    }
+  ],
+  "notes": [
+    "12/9 기준 공식 예매 상세에 명시된 공연 사실만 수집. 회차 분리, 기존 공연 불변. 포스터 미수집.",
+    "ASTRA Live 및 추가 재즈바의 개별 확정 일시는 확보하지 못함. 반복 공연을 추정해 등록하지 않음."
+  ]
+}
