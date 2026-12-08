@@ -1,0 +1,207 @@
+{
+  "batchId": "official-hongdae-20261209-ticket-recheck-pending-v1",
+  "verifiedOn": "2026-12-09",
+  "status": "pending",
+  "venues": [
+    {
+      "name": "살롱문보우",
+      "address": "서울 마포구 잔다리로 113",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "서보아트스페이스 보이드홀",
+      "address": "서울 마포구 월드컵북로12안길 3",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "엠피엠지 LOUNGE M.",
+      "address": "서울 마포구 서강로 78 엠피엠지 2층",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "events": [
+    {
+      "venue": "살롱문보우",
+      "title": "이동현 단독콘서트 [내가 이렇게 너에게 약해]",
+      "startsAt": "2026-12-11T19:30",
+      "advancePrice": 55000,
+      "doorPrice": null,
+      "lineup": "이동현",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214401",
+      "sourceName": "멜론티켓 공식 예매",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214401",
+      "reviewNote": "공식 예매처에서 회차·가격 확인. 잔여석 미확인."
+    },
+    {
+      "venue": "살롱문보우",
+      "title": "먼데이프로젝트 시즌9 [YEGNY 단독 콘서트 ‘Merry YEGNY!’]",
+      "startsAt": "2026-12-23T20:00",
+      "advancePrice": 55000,
+      "doorPrice": null,
+      "lineup": "YEGNY",
+      "sourceUrl": "https://ticket.melon.com/performance/index.htm?prodId=214415",
+      "sourceName": "멜론티켓 공식 예매",
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214415",
+      "reviewNote": "공식 예매처에서 회차·가격 확인. 잔여석 미확인."
+    },
+    {
+      "venue": "서보아트스페이스 보이드홀",
+      "title": "디어클라우드 연말 콘서트〈26´ Merry Christmas ＆ Farewell〉Week1",
+      "startsAt": "2026-12-19T18:00",
+      "advancePrice": 88000,
+      "doorPrice": null,
+      "lineup": "디어클라우드",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26015921",
+      "sourceName": "NOL 공식 예매",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26015921",
+      "reviewNote": "공식 예매처에서 회차·가격 확인. 잔여석 미확인."
+    },
+    {
+      "venue": "서보아트스페이스 보이드홀",
+      "title": "디어클라우드 연말 콘서트〈26´ Merry Christmas ＆ Farewell〉Week1",
+      "startsAt": "2026-12-20T18:00",
+      "advancePrice": 88000,
+      "doorPrice": null,
+      "lineup": "디어클라우드",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26015921",
+      "sourceName": "NOL 공식 예매",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26015921",
+      "reviewNote": "공식 예매처에서 회차·가격 확인. 잔여석 미확인."
+    },
+    {
+      "venue": "서보아트스페이스 보이드홀",
+      "title": "디어클라우드 연말 콘서트〈26´ Merry Christmas ＆ Farewell〉Week2",
+      "startsAt": "2026-12-25T18:00",
+      "advancePrice": 88000,
+      "doorPrice": null,
+      "lineup": "디어클라우드",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26015922",
+      "sourceName": "NOL 공식 예매",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26015922",
+      "reviewNote": "공식 예매처에서 회차·가격 확인. 잔여석 미확인."
+    },
+    {
+      "venue": "서보아트스페이스 보이드홀",
+      "title": "디어클라우드 연말 콘서트〈26´ Merry Christmas ＆ Farewell〉Week2",
+      "startsAt": "2026-12-26T18:00",
+      "advancePrice": 88000,
+      "doorPrice": null,
+      "lineup": "디어클라우드",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26015922",
+      "sourceName": "NOL 공식 예매",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26015922",
+      "reviewNote": "공식 예매처에서 회차·가격 확인. 잔여석 미확인."
+    },
+    {
+      "venue": "엠피엠지 LOUNGE M.",
+      "title": "78LIVE - Mombrimz",
+      "startsAt": "2026-12-10T19:30",
+      "advancePrice": 44000,
+      "doorPrice": null,
+      "lineup": "Mombrimz",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26016434",
+      "sourceName": "NOL 공식 예매",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26016434",
+      "reviewNote": "공식 예매 마감은 공연 전날 17:00. 잔여석 미확인."
+    },
+    {
+      "venue": "엠피엠지 LOUNGE M.",
+      "title": "78LIVE - 맨앤뎀(Men And Them)",
+      "startsAt": "2026-12-17T19:30",
+      "advancePrice": 44000,
+      "doorPrice": null,
+      "lineup": "맨앤뎀",
+      "sourceUrl": "https://nol.yanolja.com/ticket/products/26016852",
+      "sourceName": "NOL 공식 예매",
+      "ticketUrl": "https://nol.yanolja.com/ticket/products/26016852",
+      "reviewNote": "공식 예매 마감은 공연 전날 17:00. 잔여석 미확인."
+    }
+  ],
+  "statusObservations": [
+    {
+      "venue": "우무지",
+      "title": "Thirsty Thursday X Light ON",
+      "startsAt": "2026-12-09T19:00",
+      "sourceUrl": "https://www.wumuji.com/schedule",
+      "observedStatus": "on_sale_label",
+      "note": "공식 일정의 표기만 기록; 실제 잔여석/가격 또는 현장 판매 가능 여부는 미확인."
+    },
+    {
+      "venue": "우무지",
+      "title": "ROOM TO BLOOM | 1415 단독공연",
+      "startsAt": "2026-12-11T20:00",
+      "sourceUrl": "https://www.wumuji.com/schedule",
+      "observedStatus": "on_sale_label",
+      "note": "공식 일정의 표기만 기록; 실제 잔여석/가격 또는 현장 판매 가능 여부는 미확인."
+    },
+    {
+      "venue": "우무지",
+      "title": "WINTER TOGETHER",
+      "startsAt": "2026-12-13T19:00",
+      "sourceUrl": "https://www.wumuji.com/schedule",
+      "observedStatus": "on_sale_label",
+      "note": "공식 일정의 표기만 기록; 실제 잔여석/가격 또는 현장 판매 가능 여부는 미확인."
+    },
+    {
+      "venue": "우무지",
+      "title": "Thirsty Thursday X Light ON",
+      "startsAt": "2026-12-17T19:00",
+      "sourceUrl": "https://www.wumuji.com/schedule",
+      "observedStatus": "on_sale_label",
+      "note": "공식 일정의 표기만 기록; 실제 잔여석/가격 또는 현장 판매 가능 여부는 미확인."
+    },
+    {
+      "venue": "우무지",
+      "title": "MONO4OLY EP [CARPET RIDE TO NOWHERE] Release Showcase",
+      "startsAt": "2026-12-18T19:30",
+      "sourceUrl": "https://www.wumuji.com/schedule",
+      "observedStatus": "on_sale_label",
+      "note": "공식 일정의 표기만 기록; 실제 잔여석/가격 또는 현장 판매 가능 여부는 미확인."
+    },
+    {
+      "venue": "우무지",
+      "title": "세대공감 · 연말 대통합 스페셜",
+      "startsAt": "2026-12-26T15:00",
+      "sourceUrl": "https://www.wumuji.com/schedule",
+      "observedStatus": "not_open_yet",
+      "note": "공식 일정의 표기만 기록; 실제 잔여석/가격 또는 현장 판매 가능 여부는 미확인."
+    }
+  ],
+  "unverifiedLeads": [
+    {
+      "venue": "살롱문보우",
+      "title": "주윤하 콘서트〈그렇게 겨울〉",
+      "startsAt": "2026-12-20T17:00",
+      "advancePrice": 77000,
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214291",
+      "sourceUrl": "https://www.kticketing.com/ko/tickets/joo-yoon-ha-concert-winter-so-far-seoul-2026",
+      "blocker": "공식 링크 확인했으나 본문 재조회 실패"
+    },
+    {
+      "venue": "살롱문보우",
+      "title": "싱어송라이터 이정권 연말 단독 콘서트 ‘인사’",
+      "startsAt": "2026-12-26T19:00",
+      "advancePrice": 66000,
+      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214399",
+      "sourceUrl": "https://www.kticketing.com/ko/tickets/lee-jeong-kwon-solo-concert-in-sa-year-end-single-concert",
+      "blocker": "공식 본문 접근 제한"
+    },
+    {
+      "venue": "우무지",
+      "title": "PATCHWORK Vol.4",
+      "date": "2026-12-20",
+      "lineup": "뷰렛, 취향상점, 애리",
+      "sourceUrl": "https://www.wumuji.com/schedule",
+      "blocker": "공식 오픈예정 표시; 시작 시간 미확인"
+    }
+  ],
+  "notes": [
+    "기존 Merry YEGNY 후보를 공식 멜론 상세 확인으로 해소. 과거 후보 파일은 감사 기록으로 유지.",
+    "키라라·Jagwar Twin 29CM 원본 재조회 실패; 스킵잭 및 고고학 원본 재조회 실패. 접근 불가를 취소 또는 매진으로 간주하지 않음.",
+    "우무지 상태 관찰 6건은 검수용 메타데이터로만 보존. DB 기존 행 자동 수정 없음. 확정 취소 및 매진 추가 확인 없음; 전체 공연 재검증 아님.",
+    "포스터 미수집. LOUNGE M.은 홍대/창전동 권역 신규 공연장."
+  ]
+}
