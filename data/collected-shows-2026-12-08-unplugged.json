@@ -1,0 +1,219 @@
+{
+  "batchId": "official-hongdae-20261208-unplugged-pending-v1",
+  "verifiedOn": "2026-12-08",
+  "status": "pending",
+  "venues": [
+    {
+      "name": "고요의 방",
+      "address": "서울 마포구 와우산로29길 14-10 지층",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "언플러그드 홍대",
+      "address": "서울 마포구 와우산로33길 26 지하 공연장",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "라이브앤라우드",
+      "address": "서울 마포구 동교로 191 디비엠빌딩 지하2층 B201호",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "events": [
+    {
+      "venue": "고요의 방",
+      "title": "토미리라고도 불립니다…",
+      "startsAt": "2026-12-09T20:00",
+      "advancePrice": 33000,
+      "doorPrice": 35000,
+      "lineup": "Tommy Lee",
+      "sourceUrl": "https://www.unplugged-hongdae.com/",
+      "sourceName": "언플러그드 홍대 공식 홈페이지",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://www.indiego.co.kr/events/2052-%ED%86%A0%EB%AF%B8%EB%A6%AC%EB%9D%BC%EA%B3%A0%EB%8F%84-%EB%B6%88%EB%A6%BD%EB%8B%88%EB%8B%A4"
+      ],
+      "reviewNote": "공식 홈페이지에서 공연명·일자 확인, 표시 시각은 한국 시간 공개 공지와 대조. 가격은 비교 자료 기준으로 승인 전 원본 재확인. "
+    },
+    {
+      "venue": "고요의 방",
+      "title": "싱어송라이터의 밤 #50",
+      "startsAt": "2026-12-10T20:00",
+      "advancePrice": 15000,
+      "doorPrice": 18000,
+      "lineup": "임동우, 작짐비",
+      "sourceUrl": "https://www.unplugged-hongdae.com/",
+      "sourceName": "언플러그드 홍대 공식 홈페이지",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://www.indiego.co.kr/events/2169-%EC%8B%B1%EC%96%B4%EC%86%A1%EB%9D%BC%EC%9D%B4%ED%84%B0%EC%9D%98-%EB%B0%A4-50"
+      ],
+      "reviewNote": "공식 홈페이지에서 공연명·일자 확인, 표시 시각은 한국 시간 공개 공지와 대조. 가격은 비교 자료 기준으로 승인 전 원본 재확인. 19:30 입장, 음료 1인 1주문. 제3 출연진이 목록(코스모너트)과 본문(박범진)에서 다르게 표기되어 승인 전 확인."
+    },
+    {
+      "venue": "고요의 방",
+      "title": "서교동 0번지, 고요의 방 EP.06",
+      "startsAt": "2026-12-11T20:00",
+      "advancePrice": 23000,
+      "doorPrice": null,
+      "lineup": "살포시, 서지영",
+      "sourceUrl": "https://www.unplugged-hongdae.com/",
+      "sourceName": "언플러그드 홍대 공식 홈페이지",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://www.indiego.co.kr/events/2166-ep-06-%EC%82%B4%ED%8F%AC%EC%8B%9C-%EC%84%9C%EC%A7%80%EC%98%81"
+      ],
+      "reviewNote": "공식 홈페이지에서 공연명·일자 확인, 표시 시각은 한국 시간 공개 공지와 대조. 가격은 비교 자료 기준으로 승인 전 원본 재확인. "
+    },
+    {
+      "venue": "고요의 방",
+      "title": "실언",
+      "startsAt": "2026-12-13T15:00",
+      "advancePrice": 28000,
+      "doorPrice": 30000,
+      "lineup": "김새녘, 동화",
+      "sourceUrl": "https://www.unplugged-hongdae.com/",
+      "sourceName": "언플러그드 홍대 공식 홈페이지",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://momentsapp.no/event/e37de8ae-5c7b-48b7-8533-ca7c242a8aa5"
+      ],
+      "reviewNote": "공식 홈페이지에서 공연명·일자 확인, 표시 시각은 한국 시간 공개 공지와 대조. 가격은 비교 자료 기준으로 승인 전 원본 재확인. "
+    },
+    {
+      "venue": "언플러그드 홍대",
+      "title": "클럽웬즈데이",
+      "startsAt": "2026-12-09T20:00",
+      "advancePrice": 22000,
+      "doorPrice": 25000,
+      "lineup": "영센, 시기",
+      "sourceUrl": "https://www.unplugged-hongdae.com/",
+      "sourceName": "언플러그드 홍대 공식 홈페이지",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://indistreet.com/gigs/2026-12-09-%ED%81%B4%EB%9F%BD%EC%9B%AC%EC%A6%88%EB%8D%B0%EC%9D%B4-fy7y5xz4qp5dfdmxksqoj8up"
+      ],
+      "reviewNote": "공식 홈페이지에서 공연명·일자 확인, 표시 시각은 한국 시간 공개 공지와 대조. 가격은 비교 자료 기준으로 승인 전 원본 재확인. "
+    },
+    {
+      "venue": "언플러그드 홍대",
+      "title": "언플러그드 오픈스테이지",
+      "startsAt": "2026-12-10T20:00",
+      "advancePrice": 22000,
+      "doorPrice": 25000,
+      "lineup": "이은별, 버니앤텔, 일렁",
+      "sourceUrl": "https://www.unplugged-hongdae.com/",
+      "sourceName": "언플러그드 홍대 공식 홈페이지",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://momentsapp.no/event/e9665763-d659-400a-9565-bbe875fa64e9"
+      ],
+      "reviewNote": "공식 홈페이지에서 공연명·일자 확인, 표시 시각은 한국 시간 공개 공지와 대조. 가격은 비교 자료 기준으로 승인 전 원본 재확인. "
+    },
+    {
+      "venue": "언플러그드 홍대",
+      "title": "마주보기 : 이탈하여 바라보기",
+      "startsAt": "2026-12-12T15:00",
+      "advancePrice": 30000,
+      "doorPrice": 33000,
+      "lineup": "소실, 나물",
+      "sourceUrl": "https://www.unplugged-hongdae.com/",
+      "sourceName": "언플러그드 홍대 공식 홈페이지",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://indistreet.com/gigs/2026-12-12-%EB%A7%88%EC%A3%BC%EB%B3%B4%EA%B8%B0-%EC%9D%B4%ED%83%88%ED%95%98%EC%97%AC-%EB%B0%94%EB%9D%BC%EB%B3%B4%EA%B8%B0-hql31rpdta7wcal72d8r28hy"
+      ],
+      "reviewNote": "공식 홈페이지에서 공연명·일자 확인, 표시 시각은 한국 시간 공개 공지와 대조. 가격은 비교 자료 기준으로 승인 전 원본 재확인. "
+    },
+    {
+      "venue": "언플러그드 홍대",
+      "title": "언플러그드의 ‘주목’",
+      "startsAt": "2026-12-12T19:00",
+      "advancePrice": 22000,
+      "doorPrice": 25000,
+      "lineup": "나나_섬, 단한아, 지희",
+      "sourceUrl": "https://www.unplugged-hongdae.com/",
+      "sourceName": "언플러그드 홍대 공식 홈페이지",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://indistreet.com/en/gigs/2026-12-12-%EC%A3%BC%EB%AA%A9-bgoof7c5qmgn9ftps8dt3d8k"
+      ],
+      "reviewNote": "공식 홈페이지에서 공연명·일자 확인, 표시 시각은 한국 시간 공개 공지와 대조. 가격은 비교 자료 기준으로 승인 전 원본 재확인. "
+    },
+    {
+      "venue": "언플러그드 홍대",
+      "title": "언플러그드의 ‘주목’",
+      "startsAt": "2026-12-13T19:00",
+      "advancePrice": 22000,
+      "doorPrice": 25000,
+      "lineup": "치기, INCENSE, 이토록 평범한 존재",
+      "sourceUrl": "https://www.unplugged-hongdae.com/",
+      "sourceName": "언플러그드 홍대 공식 홈페이지",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://indistreet.com/weekly"
+      ],
+      "reviewNote": "공식 홈페이지에서 공연명·일자 확인, 표시 시각은 한국 시간 공개 공지와 대조. 가격은 비교 자료 기준으로 승인 전 원본 재확인. 가격은 공연장 게시물의 공개 검색 결과와 교차 확인. 개별 예매 폼 미확인."
+    },
+    {
+      "venue": "라이브앤라우드",
+      "title": "LIVEHOLICNITE 2026",
+      "startsAt": "2026-12-11T19:30",
+      "advancePrice": 26000,
+      "doorPrice": null,
+      "lineup": "사생악단, 디어데몬, 공음",
+      "sourceUrl": "https://www.youtube.com/watch?v=cZefj2zy0u4",
+      "sourceName": "라이브앤라우드 공식 YouTube 예정 공연",
+      "ticketUrl": null,
+      "evidenceUrls": [
+        "https://www.indiego.co.kr/events/2123-liveholicnite-2026",
+        "https://liveandloud.co.kr/store/"
+      ],
+      "reviewNote": "공식 채널 예정 공연 제목·날짜 검색 결과 확인. 시작 시각·가격·라인업은 공개 비교 자료 기준이며 공식 스토어 본문 미노출. 승인 전 확인."
+    }
+  ],
+  "notes": [
+    "공식 홈페이지 또는 공식 채널에서 일정 존재를 확인한 후보만 pending으로 등록. 비교 사이트 가격 및 세부정보는 원본 확인 전 공개 금지. 포스터·개인 연락처·계좌 미수집.",
+    "언플러그드 홍대와 언플러그드 라운지는 다른 공연장."
+  ],
+  "unverifiedLeads": [
+    {
+      "title": "우리들의 작업실",
+      "venue": "고요의 방",
+      "startsAt": "2026-12-13T19:30",
+      "sourceUrl": "https://www.indiego.co.kr/events/2204-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%EC%9E%91%EC%97%85%EC%8B%A4",
+      "blocker": "공식 원본 미확인, 관람료 없이 음료 주문 조건"
+    },
+    {
+      "title": "wood stick festival",
+      "venue": "록집",
+      "startsAt": "2026-12-12T18:00",
+      "sourceUrl": "https://www.indiego.co.kr/events/2035-wood-stick-festival",
+      "blocker": "주최자 원본 예매 폼 미확인"
+    },
+    {
+      "title": "Into The Live Vol.27 <Extreme Chaos>",
+      "venue": "클럽 딥퍼플",
+      "startsAt": "2026-12-12T18:00",
+      "sourceUrl": "https://lmml.kr/concerts/127",
+      "blocker": "공식 원본 게시물 미확인"
+    },
+    {
+      "title": "제 5원소 Five Elements",
+      "venue": "무대륙",
+      "startsAt": "2026-12-13T18:30",
+      "sourceUrl": "https://www.indiego.co.kr/concerts/this-weekend",
+      "blocker": "공식 원본 미확인"
+    },
+    {
+      "title": "SIDE B : Another Side of Music",
+      "venue": "록집",
+      "startsAt": "2026-12-13T20:00",
+      "sourceUrl": "https://www.indiego.co.kr/concerts/hongdae",
+      "blocker": "공식 원본 미확인"
+    }
+  ]
+}
