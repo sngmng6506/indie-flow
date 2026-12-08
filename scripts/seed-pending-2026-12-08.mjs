@@ -1,7 +1,7 @@
 // Import this manually checked batch into the existing admin review queue once.
 import postgres from 'postgres';
 import { readFile } from 'node:fs/promises';
-const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json','../data/collected-shows-2026-12-08-moonbow-hangang.json','../data/collected-shows-2026-12-08-unplugged.json'];
+const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json','../data/collected-shows-2026-12-08-moonbow-hangang.json','../data/collected-shows-2026-12-08-unplugged.json','../data/collected-shows-2026-12-08-relay.json'];
 for(const file of files) await importBatch(file);
 async function importBatch(file){
 const seed=JSON.parse(await readFile(new URL(file,import.meta.url),'utf8'));
@@ -13,7 +13,7 @@ const keys=new Set();
 for(const v of seed.venues) if(!v.name || !v.address || v.lat!==null || v.lng!==null) throw new Error('Invalid venue');
 for(const e of seed.events){
   if(!names.has(e.venue) || typeof e.title!=='string' || e.title.length<2 || e.title.length>180 || typeof e.lineup!=='string' || e.lineup.length>1000) throw new Error('Invalid event');
-  if(!/^(?:2026-12|2027-01)-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d$/.test(e.startsAt)) throw new Error('Invalid event time');
+  if(!/^(?:2026-12|2027-01|2027-02)-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d$/.test(e.startsAt)) throw new Error('Invalid event time');
   const date=new Date(e.startsAt+':00+09:00');
   if(!Number.isFinite(date.valueOf()) || new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(date)!==e.startsAt.slice(0,10)) throw new Error('Invalid calendar date');
   const key=[e.venue,e.startsAt,e.title].join('|');
@@ -38,7 +38,12 @@ for(const e of seed.events){
     '우주정거장':['www.space-culture.co.kr'],
     '프리버드':['www.ticketlink.co.kr'],
     '공상온도':['gongsangondo.moss.sc','joymin.moss.sc'],
-    '채널1969':['thisisaboutwiki.moss.sc'],
+    '채널1969':['thisisaboutwiki.moss.sc','ticket.melon.com','docs.google.com'],
+    '클럽 빵':['docs.google.com'],
+    '베이비돌':['docs.google.com'],
+    '무대륙':['docs.google.com'],
+    '인피니티클럽':['docs.google.com'],
+    '록집':['docs.google.com'],
     '서보아트스페이스 보이드홀':['gogohawk.moss.sc'],
     '거거덩 라운지':['daesocalling.moss.sc'],
     '생기스튜디오':['dreamtobe.moss.sc']
