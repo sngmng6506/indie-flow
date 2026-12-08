@@ -1,7 +1,7 @@
 // Import this manually checked batch into the existing admin review queue once.
 import postgres from 'postgres';
 import { readFile } from 'node:fs/promises';
-const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json','../data/collected-shows-2026-12-08-moonbow-hangang.json'];
+const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json','../data/collected-shows-2026-12-08-late.json','../data/collected-shows-2026-12-08-small-clubs.json','../data/collected-shows-2026-12-08-christmas.json','../data/collected-shows-2026-12-08-moonbow-hangang.json','../data/collected-shows-2026-12-08-unplugged.json'];
 for(const file of files) await importBatch(file);
 async function importBatch(file){
 const seed=JSON.parse(await readFile(new URL(file,import.meta.url),'utf8'));
@@ -22,6 +22,9 @@ for(const e of seed.events){
   const allowed = {
     '플렉스 3호점':['www.unplugged-lounge.com'],
     '언플러그드 라운지':['www.unplugged-lounge.com'],
+    '언플러그드 홍대':['www.unplugged-hongdae.com'],
+    '고요의 방':['www.unplugged-hongdae.com'],
+    '라이브앤라우드':['www.youtube.com'],
     'KT&G상상마당 홍대':['www.sangsangmadang.com','highjinkx.squarespace.com','ticket.melon.com'],
     '벨르':['velr.co.kr'],
     '롤링홀':['rollinghall.co.kr','www.rollinghall.co.kr','w.rollinghall.co.kr','gimbabrecords2.com'],
@@ -43,6 +46,7 @@ for(const e of seed.events){
   const source=new URL(e.sourceUrl);
   if(source.protocol!=='https:' || source.username || source.password || !allowed[e.venue]?.includes(source.hostname)) throw new Error('Unexpected source');
   if(source.hostname==='docs.google.com' && !/^\/forms\/d\/e\/[A-Za-z0-9_-]+\/viewform$/.test(source.pathname)) throw new Error('Unexpected form path');
+  if(source.hostname==='www.youtube.com' && (source.pathname!=='/watch' || !/^[A-Za-z0-9_-]{11}$/.test(source.searchParams.get('v')||''))) throw new Error('Unexpected video URL');
   if(e.ticketUrl){
     const ticket=new URL(e.ticketUrl);
     if(ticket.protocol!=='https:' || ticket.username || ticket.password || ![source.hostname,'ticket.melon.com','ticket.29cm.co.kr','ticket.yes24.com','www.ticketlink.co.kr'].includes(ticket.hostname)) throw new Error('Unexpected ticket URL');
