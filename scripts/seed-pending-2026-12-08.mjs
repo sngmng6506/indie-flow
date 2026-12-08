@@ -1,7 +1,7 @@
 // Import this manually checked batch into the existing admin review queue once.
 import postgres from 'postgres';
 import { readFile } from 'node:fs/promises';
-const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json'];
+const files=['../data/collected-shows-2026-12-08.json','../data/collected-shows-2026-12-08-expanded.json','../data/collected-shows-2026-12-08-ticketing.json'];
 for(const file of files) await importBatch(file);
 async function importBatch(file){
 const seed=JSON.parse(await readFile(new URL(file,import.meta.url),'utf8'));
@@ -25,7 +25,12 @@ for(const e of seed.events){
     'KT&G상상마당 홍대':['www.sangsangmadang.com'],
     '벨르':['velr.co.kr'],
     '롤링홀':['rollinghall.co.kr','www.rollinghall.co.kr','w.rollinghall.co.kr'],
-    '우무지':['www.wumuji.com']
+    '우무지':['www.wumuji.com'],
+    '공상온도':['gongsangondo.moss.sc','joymin.moss.sc'],
+    '채널1969':['thisisaboutwiki.moss.sc'],
+    '서보아트스페이스 보이드홀':['gogohawk.moss.sc'],
+    '거거덩 라운지':['daesocalling.moss.sc'],
+    '생기스튜디오':['dreamtobe.moss.sc']
   };
   const source=new URL(e.sourceUrl);
   if(source.protocol!=='https:' || source.username || source.password || !allowed[e.venue]?.includes(source.hostname)) throw new Error('Unexpected source');
