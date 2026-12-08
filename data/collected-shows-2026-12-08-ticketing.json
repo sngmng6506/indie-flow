@@ -1,0 +1,127 @@
+{
+  "batchId": "official-ticket-hongdae-20261208-pending-v1",
+  "verifiedOn": "2026-12-08",
+  "status": "pending",
+  "venues": [
+    {
+      "name": "공상온도",
+      "address": "서울 마포구 동교로23길 40 지하1층",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "채널1969",
+      "address": "서울 마포구 연희로 35",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "서보아트스페이스 보이드홀",
+      "address": "서울 마포구 월드컵북로12안길 3",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "거거덩 라운지",
+      "address": "서울 서대문구 신촌역로 22-5",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "생기스튜디오",
+      "address": "서울 마포구 와우산로 137 5층",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "events": [
+    {
+      "venue": "공상온도",
+      "title": "The Cozy House : 김제형 & 진수영",
+      "startsAt": "2026-12-09T20:00",
+      "advancePrice": 35000,
+      "doorPrice": 40000,
+      "lineup": "김제형, 진수영",
+      "sourceUrl": "https://gongsangondo.moss.sc/the-cozy-house",
+      "sourceName": "주최자 공식 예매 페이지 (Moss)",
+      "ticketUrl": "https://gongsangondo.moss.sc/the-cozy-house",
+      "reviewNote": ""
+    },
+    {
+      "venue": "채널1969",
+      "title": "[DOUBLE TROUBLE] Waking Suns, THSS, wiki",
+      "startsAt": "2026-12-11T21:00",
+      "advancePrice": 20000,
+      "doorPrice": 25000,
+      "lineup": "Waking Suns, THSS, wiki",
+      "sourceUrl": "https://thisisaboutwiki.moss.sc/double-trouble",
+      "sourceName": "주최자 공식 예매 페이지 (Moss)",
+      "ticketUrl": "https://thisisaboutwiki.moss.sc/double-trouble",
+      "reviewNote": ""
+    },
+    {
+      "venue": "공상온도",
+      "title": "우리가 타들어가는 불꽃이라면",
+      "startsAt": "2026-12-12T18:30",
+      "advancePrice": 0,
+      "doorPrice": null,
+      "lineup": "오오오, 이글루베이",
+      "sourceUrl": "https://joymin.moss.sc/igloobay-o-o-o",
+      "sourceName": "주최자 공식 예매 페이지 (Moss)",
+      "ticketUrl": "https://joymin.moss.sc/igloobay-o-o-o",
+      "reviewNote": "무료 입장, 자율 후원. 현장 입장 가능 여부는 잔여석에 따라 달라짐."
+    },
+    {
+      "venue": "서보아트스페이스 보이드홀",
+      "title": "ISSUE NO.07 : THX TO 2026",
+      "startsAt": "2026-12-13T18:00",
+      "advancePrice": 66000,
+      "doorPrice": null,
+      "lineup": "고고학",
+      "sourceUrl": "https://gogohawk.moss.sc/gogohawk",
+      "sourceName": "주최자 공식 예매 페이지 (Moss)",
+      "ticketUrl": "https://gogohawk.moss.sc/gogohawk",
+      "reviewNote": "2026-12-08 예매처 매진 표시. 공개 승인 전 판매 상태 재확인."
+    },
+    {
+      "venue": "거거덩 라운지",
+      "title": "Christmas is coming to Seoul!",
+      "startsAt": "2026-12-19T17:30",
+      "advancePrice": 15000,
+      "doorPrice": 20000,
+      "lineup": "이평범, 헤일리, 대소콜링, 김초원",
+      "sourceUrl": "https://daesocalling.moss.sc/christmas-is-coming-to-seoul",
+      "sourceName": "주최자 공식 예매 페이지 (Moss)",
+      "ticketUrl": "https://daesocalling.moss.sc/christmas-is-coming-to-seoul",
+      "reviewNote": ""
+    },
+    {
+      "venue": "생기스튜디오",
+      "title": "howhowmusic x Dream To Be : <howhowfriends in Seoul>",
+      "startsAt": "2026-12-20T19:00",
+      "advancePrice": 37000,
+      "doorPrice": 40000,
+      "lineup": "Mombrimz, A Wordless Orange, 다다다",
+      "sourceUrl": "https://dreamtobe.moss.sc/howhowfriends-in-seoul",
+      "sourceName": "주최자 공식 예매 페이지 (Moss)",
+      "ticketUrl": "https://dreamtobe.moss.sc/howhowfriends-in-seoul",
+      "reviewNote": ""
+    },
+    {
+      "venue": "공상온도",
+      "title": "RORY GREEN Live In Seoul",
+      "startsAt": "2026-12-21T20:00",
+      "advancePrice": 30000,
+      "doorPrice": 35000,
+      "lineup": "RORY GREEN",
+      "sourceUrl": "https://gongsangondo.moss.sc/rory-green-live-in-seoul",
+      "sourceName": "주최자 공식 예매 페이지 (Moss)",
+      "ticketUrl": "https://gongsangondo.moss.sc/rory-green-live-in-seoul",
+      "reviewNote": ""
+    }
+  ],
+  "notes": [
+    "주최자 직접 등록 예매 페이지의 공개 공연 사실만 확인. 연락처·결제 계좌·포스터는 수집하지 않음.",
+    "무료 공연의 현장 입장 가능 여부와 매진 표시를 승인 시 재확인."
+  ]
+}
