@@ -10,6 +10,7 @@ const time=new Intl.DateTimeFormat(en?'en-US':'ko-KR',{timeZone:'Asia/Seoul',hou
 const day=new Intl.DateTimeFormat(en?'en-US':'ko-KR',{timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric',weekday:'long'});
 const mins=e.lat!==null&&e.lng!==null?walkMinutes(hongdae,{lat:Number(e.lat),lng:Number(e.lng)}):null;
 const poster=e.poster_approved?e.poster_url:null;
+const isPast=new Date(e.starts_at).getTime() < Date.now();
 const directions=e.lat!==null&&e.lng!==null?`https://map.naver.com/p/search/${encodeURIComponent(e.venue_address)}`:`https://map.naver.com/p/search/${encodeURIComponent(e.venue_name)}`;
 const description=e.summary||(en?`${e.title} at ${e.venue_name}. Show time, price and tickets.`:`${e.venue_name}에서 열리는 ${e.title}. 시간·가격·예매 정보 확인.`);
 const canonical=new URL(Astro.url.pathname,import.meta.env.PUBLIC_SITE_URL||import.meta.env.SITE||Astro.url.origin).toString();
@@ -19,6 +20,7 @@ const schema={ '@context':'https://schema.org','@type':'MusicEvent',name:e.title
 <Base title={e.title} description={description} lang={lang} image={poster}>
   <p style="margin:20px 0"><a href={`/?lang=${lang}`}>{en?'← All shows':'← 공연 목록으로'}</a></p>
   <p class="small muted">{day.format(new Date(e.starts_at))}</p>
+  {isPast&&<p class="small muted">{en?'Past performance · Tickets may no longer be available':'지난 공연 · 현재 예매할 수 없는 공연입니다'}</p>}
   <h1 class="detail-title">{e.title}</h1>
   <p>{e.venue_name}</p>
   {poster&&<img src={poster} alt={e.title+(en?' concert poster':' 공연 포스터')} style="width:180px;max-width:100%;margin:18px 0" loading="lazy"/>}
@@ -31,7 +33,7 @@ const schema={ '@context':'https://schema.org','@type':'MusicEvent',name:e.title
   <section class="detail-section"><h2>{en?'Source':'공연 정보 출처'}</h2><p><a class="safe-break" href={e.source_url} target="_blank" rel="noopener noreferrer">{e.source_name||e.venue_name} {en?'Original post':'원본 게시물'} ↗</a></p><button class="underlink" id="report-btn" type="button">{en?'Report incorrect information':'정보가 다르면 알려주세요'}</button>
     <form id="report" hidden><div class="field"><label for="report-field">{en?'Field to correct':'수정할 항목'}</label><select id="report-field" name="field"><option value="time">{en?'Time':'시간'}</option><option value="price">{en?'Price':'가격'}</option><option value="place">{en?'Venue':'장소'}</option><option value="canceled">{en?'Canceled':'취소'}</option><option value="other">{en?'Other':'기타'}</option></select></div><div class="field"><label for="report-note">{en?'Details (optional)':'설명 (선택)'}</label><textarea id="report-note" name="note" maxlength="300"></textarea></div><button class="btn" type="submit">{en?'Submit':'보내기'}</button><p aria-live="polite" id="report-result"></p></form>
   </section>
-  <div class="actions"><a class="btn" href={directions} target="_blank" rel="noopener noreferrer" data-track="route_click">{en?'Directions':'길찾기'}</a>{e.ticket_url&&<a class="btn primary" href={e.ticket_url} target="_blank" rel="noopener noreferrer" data-track="ticket_click">{en?'Tickets':'예매하기'}</a>}</div>
+  <div class="actions"><a class="btn" href={directions} target="_blank" rel="noopener noreferrer" data-track="route_click">{en?'Directions':'길찾기'}</a>{!isPast&&e.ticket_url&&<a class="btn primary" href={e.ticket_url} target="_blank" rel="noopener noreferrer" data-track="ticket_click">{en?'Tickets':'예매하기'}</a>}</div>
   <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g,'\\u003c')}/>
 </Base>
 <script>

@@ -1,15 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
-import {eventPriceLabel,filterByWalk,getCounts,getEvents,isDate,offsetDate,parseWalkFilter,publicEvent,seoulDate,hongdae} from '../lib/events';
+import {eventPriceLabel,filterByWalk,getCounts,getEvents,isDate,isPastSeoulDate,offsetDate,parseWalkFilter,publicEvent,seoulDate,hongdae} from '../lib/events';
 const today=seoulDate();
 const date=Astro.url.searchParams.get('date')||today;
 const selected=isDate(date)?date:today;
 const language=Astro.url.searchParams.get('lang')==='en'?'en':'ko';
 const walk=parseWalkFilter(Astro.url.searchParams.get('walk'));
 const fromParam=Astro.url.searchParams.get('from');
-const requestedWindow=fromParam&&isDate(fromParam)&&fromParam>=today&&selected>=fromParam&&selected<offsetDate(fromParam,14)?fromParam:null;
-const windowStart=requestedWindow||(selected>today?selected:today);
-const previousStart=windowStart>today?(offsetDate(windowStart,-14)<today?today:offsetDate(windowStart,-14)):null;
+const requestedWindow=fromParam&&isDate(fromParam)&&selected>=fromParam&&selected<offsetDate(fromParam,14)?fromParam:null;
+const windowStart=requestedWindow||selected;
+const previousStart=offsetDate(windowStart,-14);
+const historical=isPastSeoulDate(selected);
 const nextStart=offsetDate(windowStart,14);
 const dateCounts=await getCounts(windowStart,14);
 const countMap=new Map(dateCounts.map(c=>[c.date,Number(c.count)]));
@@ -28,7 +29,8 @@ const windowLink=(start:string)=>`/?date=${start}&from=${start}&walk=${walk}&lan
 ---
 <Base title={en?'Live indie shows near Hongdae':'오늘의 인디 공연'} description={en?'Discover upcoming independent live music performances near Hongdae, Hapjeong and Sangsu in Seoul. Browse dates, venues and ticket prices.':'홍대·합정·상수·연남·망원·신촌의 인디 공연 일정과 입장료, 공연장 위치를 확인하세요.'} lang={language}>
   <script type="application/ld+json" set:html={JSON.stringify(homepageSchema).replace(/</g,'\\u003c')}/>
-  <h1 class="hero">{en?'Live indie shows near you':'오늘 걸어갈 수 있는 공연'}</h1>
+  <h1 class="hero">{historical?(en?'Past live shows':'지난 공연 기록'):(en?'Live indie shows near you':'오늘 걸어갈 수 있는 공연')}</h1>
+  {historical&&<p class="small muted">{en?`${selected} performance archive. Ticket availability is not implied.`:`${selected}의 공연 기록입니다. 현재 예매 가능한 공연이 아닙니다.`}</p>}
   <nav class="date-strip" aria-label={en?'Choose a date':'날짜 선택'}>
     {dates.map(d=><a href={link(d)} aria-current={selected===d?'date':undefined}><span class="small">{dateFmt.format(new Date(d+'T12:00:00Z')).split(' ')[0]}</span><strong>{Number(d.slice(-2))}</strong><span class="small">{countMap.get(d)||0}{en?' shows':'개'}</span></a>)}
   </nav>
@@ -58,7 +60,7 @@ const windowLink=(start:string)=>`/?date=${start}&from=${start}&walk=${walk}&lan
     {events.map((e,i)=><a class="card" href={`/events/${e.id}?lang=${language}`} hidden={!visible.includes(e)} data-walk={e.walkMinutes??''} data-lat={rawEvents[i].lat??''} data-lng={rawEvents[i].lng??''}>
       {e.poster&&<img class="poster" src={e.poster.url} alt={e.poster.alt} loading="lazy"/>}
       <div class="card-body"><div class="rowline"><span class="time">{timeFmt.format(new Date(String(e.startsAt)))}</span><span class="small muted" data-distance>{e.walkMinutes===null?(en?'Distance unknown':'거리 정보 없음'):(en?`~${e.walkMinutes} min walk`:`도보 약 ${e.walkMinutes}분`)}</span></div>
-      <h2>{e.title}</h2><p>{e.venue.name}</p><p class="small muted">{eventPriceLabel(e,en)}</p></div>
+      <h2>{e.title}</h2><p>{e.venue.name}</p><p class="small muted">{historical?(en?'Past performance · ':'지난 공연 · '):''}{eventPriceLabel(e,en)}</p></div>
     </a>)}
   </div>
   <section class="empty" id="empty-state" hidden={visible.length!==0}><h2>{en?'No shows found':'조건에 맞는 공연이 없습니다'}</h2><p>{en?'Try viewing all distances or another day.':'거리를 늘리거나 다른 날짜를 선택해 보세요.'}</p><a class="btn" href={link(selected,'all')}>{en?'View all shows':'전체 공연 보기'}</a></section>

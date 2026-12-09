@@ -12,18 +12,22 @@ export async function getEvents(date: string, admin = false) {
   return db()`SELECT e.*, v.name AS venue_name, v.address AS venue_address, v.lat, v.lng
     FROM events e JOIN venues v ON v.id=e.venue_id
     WHERE (${admin} OR e.status='published')
-    AND (${admin} OR (e.starts_at >= now() AND (e.starts_at AT TIME ZONE 'Asia/Seoul')::date = ${date}::date))
+    AND (${admin} OR ((e.starts_at AT TIME ZONE 'Asia/Seoul')::date = ${date}::date AND (${date}::date < (now() AT TIME ZONE 'Asia/Seoul')::date OR e.starts_at >= now())))
     ORDER BY e.starts_at ASC LIMIT 500`;
 }
 export async function getCounts(from: string, days = 14) {
   return db()`SELECT (starts_at AT TIME ZONE 'Asia/Seoul')::date::text AS date, count(*)::int AS count
-    FROM events WHERE status='published' AND starts_at >= now()
+    FROM events WHERE status='published'
+    AND ((starts_at AT TIME ZONE 'Asia/Seoul')::date < (now() AT TIME ZONE 'Asia/Seoul')::date OR starts_at >= now())
     AND (starts_at AT TIME ZONE 'Asia/Seoul')::date >= ${from}::date
     AND (starts_at AT TIME ZONE 'Asia/Seoul')::date < (${from}::date + ${days}::int)
     GROUP BY 1 ORDER BY 1`;
 }
 export function seoulDate(date = new Date()) {
   return new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(date);
+}
+export function isPastSeoulDate(date: string, now = new Date()) {
+  return date < seoulDate(now);
 }
 export function offsetDate(date: string, days: number) {
   const parsed = new Date(date + 'T00:00:00Z');

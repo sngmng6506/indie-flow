@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {filterByWalk,parseWalkFilter,resolveOrigin,hongdae,isDate,publicEvent,walkMinutes,eventPriceLabel,offsetDate} from '../src/lib/events';
+import {filterByWalk,parseWalkFilter,resolveOrigin,hongdae,isDate,isPastSeoulDate,publicEvent,walkMinutes,eventPriceLabel,offsetDate} from '../src/lib/events';
 
 test('distance filtering keeps shows with unknown coordinates visible',()=>{
   const items=[{walkMinutes:5},{walkMinutes:16},{walkMinutes:null}];
@@ -51,4 +51,14 @@ test('calendar paging spans November and late December with UTC-stable days',()=
   assert.equal(offsetDate('2026-11-22',14),'2026-12-06');
   assert.equal(offsetDate('2026-12-06',14),'2026-12-20');
   assert.equal(offsetDate('2026-12-20',-14),'2026-12-06');
+});
+
+test('historical dates use Seoul calendar day across UTC day boundaries',()=>{
+  const clock=new Date('2026-12-09T01:30:00Z');
+  assert.equal(isPastSeoulDate('2026-11-29',clock),true);
+  assert.equal(isPastSeoulDate('2026-12-08',clock),true);
+  assert.equal(isPastSeoulDate('2026-12-09',clock),false);
+  assert.equal(isPastSeoulDate('2026-12-10',clock),false);
+  const justBeforeMidnightSeoul=new Date('2026-12-08T14:59:00Z');
+  assert.equal(isPastSeoulDate('2026-12-08',justBeforeMidnightSeoul),false);
 });
